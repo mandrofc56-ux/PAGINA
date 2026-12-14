@@ -1,0 +1,235 @@
+{
+  "projectTitle": "A kilómetros de ti, pero cerca de tu corazón ❤️",
+  "countries": {
+    "origin": {
+      "name": "Venezuela",
+      "flag": "🇻🇪",
+      "subtitle": "Desde aquí te pienso cada día"
+    },
+    "destination": {
+      "name": "México",
+      "flag": "🇲🇽",
+      "subtitle": "Donde está la persona que me hace sonreír"
+    },
+    "symbolicDistanceLabel": "Más de 2,500 km simbólicos entre ambos países",
+    "symbolicDistanceNote": "Distancia aproximada de corazón a corazón — sin importar las ciudades, los kilómetros desaparecen cuando estamos juntos."
+  },
+  "music": {
+    "title": "Love Story (Orchestra Version)",
+    "artist": "Indila — Slowed & Reverb",
+    "src": "music/Love Story (Orchestra version) - Indila (slowed, reverb, 10 min loop, choir part only) - 10 Minute Loops.mp3"
+  },
+  "welcome": {
+    "quote": "Hay personas que llegan a tu vida sin avisar... y terminan convirtiéndose en alguien muy especial.",
+    "subquote": "Esta pequeña sorpresa es para ti. ❤️",
+    "cta": "Abrir nuestra historia"
+  },
+  "distance": {
+    "title": "Dos países, una conexión.",
+    "paragraphs": [
+      "Quizás no podamos estar físicamente cerca todavía, pero eso no impide que podamos compartir momentos, conversaciones, risas y recuerdos.",
+      "A veces me pongo a pensar en lo curioso que es haber conocido a alguien que está tan lejos y que, aun así, se ha vuelto tan importante para mí."
+    ]
+  },
+  "memoriesSection": {
+    "title": "Entre partidas, risas y llamadas.",
+    "subtitle": "Pequeños mundos digitales que se volvieron recuerdos reales para mí.",
+    "cards": [
+      {
+        "id": "roblox",
+        "badge": "Roblox",
+        "title": "Nuestras partidas en Roblox",
+        "text": "¿Quién diría que unas partidas de Roblox terminarían convirtiéndose en recuerdos tan bonitos? Me encanta recordar esos momentos en los que simplemente entrábamos a jugar y terminábamos pasando un buen rato.",
+        "image": "images/recuerdos/4.jpg",
+        "alt": "Nuestros avatares tomados de la mano en Roblox — Holding hands with VPX",
+        "extraImages": [
+          "images/recuerdos/4.jpg",
+          "images/recuerdos/1.jpg",
+          "images/recuerdos/3.jpg"
+        ],
+        "hasRealPhoto": true,
+        "accent": "pink"
+      },
+      {
+        "id": "free-fire",
+        "badge": "Free Fire",
+        "title": "Dúo en Free Fire",
+        "text": "También están nuestras partidas de Free Fire, esos momentos donde compartimos risas, jugadas y hasta momentos de locura. No importa tanto quién gana, sino con quién estoy jugando.",
+        "image": "images/recuerdos/5.jpg",
+        "alt": "Nuestro dúo en el lobby de Free Fire",
+        "extraImages": [
+          "images/recuerdos/5.jpg",
+          "images/recuerdos/2.jpg"
+        ],
+        "hasRealPhoto": true,
+        "accent": "cherry"
+      },
+      {
+        "id": "discord",
+        "badge": "Discord",
+        "title": "Nuestras llamadas por Discord",
+        "text": "Y esas conversaciones por Discord... porque a veces no hace falta hacer algo extraordinario. Simplemente escucharte, hablar contigo y compartir un ratito ya hace especial mi día.",
+        "image": null,
+        "alt": "Ilustración de nuestras llamadas nocturnas por Discord entre México y Venezuela",
+        "extraImages": [],
+        "hasRealPhoto": false,
+        "placeholderHint": "Espacio opcional para una captura de Discord en public/images/recuerdos/",
+        "accent": "violet"
+      }
+    ]
+  },
+  "aboutHer": {
+    "title": "Quiero que conozcas algo de mí.",
+    "paragraphs": [
+      "Quiero que sepas que cuando te digo que me importas, lo digo de verdad.",
+      "Me has contado cosas de tu vida, me has permitido conocerte un poquito más y también me contaste que tienes un hijo.",
+      "Quiero que sepas que eso no cambia lo que siento por ti. No tienes que esconderme partes de tu vida ni sentir que debes ser alguien diferente para gustarme.",
+      "Entiendo que tu vida tiene responsabilidades y que hay cosas que merecen respeto y comprensión.",
+      "No quiero prometerte un mundo perfecto ni decirte palabras bonitas que después no pueda demostrar. Quiero conocerte, escucharte, respetarte y demostrarte con hechos que mi cariño es sincero.",
+      "Me gustaría que podamos construir algo bonito, sin prisas, pero con muchas ganas."
+    ],
+    "featuredQuote": "Quiero conocerte, escucharte, respetarte y demostrarte con hechos que mi cariño es sincero."
+  },
+  "dreams": {
+    "title": "Y si algún día estamos juntitos...",
+    "items": [
+      {
+        "id": "hug",
+        "icon": "heart-handshake",
+        "title": "Un abrazo sin pantalla",
+        "description": "Poder abrazarte después de tanto tiempo."
+      },
+      {
+        "id": "play",
+        "icon": "gamepad",
+        "title": "Jugar lado a lado",
+        "description": "Jugar juntos sin preocuparnos por la distancia."
+      },
+      {
+        "id": "calls",
+        "icon": "video",
+        "title": "Risas sin horario",
+        "description": "Hacer videollamadas y reírnos de cualquier tontería."
+      },
+      {
+        "id": "days",
+        "icon": "sun-moon",
+        "title": "En las buenas y en las difíciles",
+        "description": "Compartir nuestros días buenos y también los difíciles."
+      },
+      {
+        "id": "know",
+        "icon": "sparkles",
+        "title": "Descubrirnos poco a poco",
+        "description": "Conocernos cada vez más."
+      },
+      {
+        "id": "memories",
+        "icon": "camera",
+        "title": "Recuerdos frente a frente",
+        "description": "Crear recuerdos que no dependan de una pantalla."
+      },
+      {
+        "id": "eyes",
+        "icon": "eye",
+        "title": "Mirándote a los ojos",
+        "description": "Poder decirte que te quiero mirándote a los ojos."
+      }
+    ],
+    "closing": "No sé exactamente qué nos espera, pero sí sé que me gustaría descubrirlo contigo."
+  },
+  "gallery": {
+    "title": "Nuestros momentos guardados.",
+    "subtitle": "Capturas reales de lo que ya hemos compartido y espacios reservados para lo que aún nos falta vivir.",
+    "items": [
+      {
+        "id": "img-4",
+        "src": "images/recuerdos/4.jpg",
+        "title": "Tomados de la mano",
+        "caption": "Holding hands with VPX — hasta en un juego de ositos se siente bonito caminar contigo.",
+        "tag": "Roblox",
+        "aspect": "landscape",
+        "isPlaceholder": false
+      },
+      {
+        "id": "img-1",
+        "src": "images/recuerdos/1.jpg",
+        "title": "Entre brillos y aventuras",
+        "caption": "VPX e isabelle23k juntos — uno de esos ratos jugando sin mirar el reloj.",
+        "tag": "Roblox",
+        "aspect": "portrait",
+        "isPlaceholder": false
+      },
+      {
+        "id": "img-5",
+        "src": "images/recuerdos/5.jpg",
+        "title": "Nuestro dúo en Bermuda",
+        "caption": "En el lobby de Free Fire, listos para otra partida entre risas y locuras.",
+        "tag": "Free Fire",
+        "aspect": "landscape",
+        "isPlaceholder": false
+      },
+      {
+        "id": "img-2",
+        "src": "images/recuerdos/2.jpg",
+        "title": "Un estado que me llegó al corazón",
+        "caption": "Un recuerdo guardado de Free Fire y palabras sinceras que hacen feliz cualquier día.",
+        "tag": "Recuerdo especial",
+        "aspect": "portrait",
+        "isPlaceholder": false
+      },
+      {
+        "id": "img-3",
+        "src": "images/recuerdos/3.jpg",
+        "title": "Sobreviviendo juntos",
+        "caption": "En medio del caos de las rondas en Roblox, siempre buscándonos en el mapa.",
+        "tag": "Roblox",
+        "aspect": "landscape",
+        "isPlaceholder": false
+      }
+    ],
+    "placeholders": [
+      {
+        "id": "placeholder-nosotros-1",
+        "title": "Nuestra primera foto en persona",
+        "caption": "Espacio reservado para el día en que la distancia entre México y Venezuela se vuelva un abrazo.",
+        "folderHint": "public/images/nosotros/"
+      },
+      {
+        "id": "placeholder-nosotros-2",
+        "title": "Nuestras llamadas interminables",
+        "caption": "Espacio reservado para capturas o recuerdos de nuestras noches hablando por Discord.",
+        "folderHint": "public/images/nosotros/"
+      }
+    ]
+  },
+  "letter": {
+    "title": "Una carta para ti",
+    "envelopeHint": "Toca el sobre para abrir la carta",
+    "paragraphs": [
+      "Quiero decirte algo que llevo guardando.",
+      "Me gustas muchísimo. Me encanta compartir tiempo contigo, hablar contigo y recordar cada uno de esos momentos que hemos vivido, incluso cuando solamente estamos jugando o hablando por Discord.",
+      "Sé que estamos lejos, que tú estás en México y yo en Venezuela, pero no quiero que la distancia sea lo único que defina lo que podemos llegar a construir.",
+      "Quiero estar para ti, escucharte, apoyarte y conocerte en todas tus facetas. No espero que seas perfecta, porque tampoco lo soy yo.",
+      "Quiero algo sincero, bonito, con confianza, respeto y reciprocidad.",
+      "Y después de todo esto... hay algo que quiero preguntarte."
+    ],
+    "cta": "Tengo una pregunta para ti ❤️"
+  },
+  "proposal": {
+    "preTitle": "Hay algo que quiero preguntarte...",
+    "question": "¿QUIERES SER MI NOVIA? ❤️",
+    "subtitle": "Me encantaría que pudiéramos comenzar esta historia juntos, sin importar los kilómetros que nos separan.",
+    "acceptButton": "SI, QUIERO ❤️",
+    "thinkButton": "QUIERO PENSARLO 💗",
+    "acceptedTitle": "¡NO SABES LO FELIZ QUE ME HACE LEER ESO! ❤️",
+    "acceptedParagraphs": [
+      "Gracias por darme la oportunidad de compartir esta historia contigo.",
+      "Prometo poner de mi parte para que podamos construir algo bonito, con respeto, cariño, confianza y muchas sonrisas.",
+      "Te quiero muchísimo. 🇻🇪❤️🇲🇽"
+    ],
+    "whatsappButton": "Enviar mi respuesta ❤️",
+    "thinkingMessage": "Está bien, preciosa. No tienes que responderme ahora mismo. Quiero que te sientas libre y cómoda con tu decisión. Lo importante para mí es que seas sincera conmigo. ❤️",
+    "returnButton": "Volver a la pregunta"
+  }
+}
